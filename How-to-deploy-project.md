@@ -1,4 +1,4 @@
-Docker installation: `[Download Docker](https://www.docker.com/get-started)`
+Docker installation: [Download Docker](https://www.docker.com/get-started)
 
 ***
 
